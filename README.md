@@ -1,31 +1,27 @@
 # Tikhon Kharitonov
 
-**System Administrator · Infrastructure & DevOps**  
-Moscow, Russia
+**System Administrator · Moscow · Open to remote infrastructure roles**  
+[Telegram](https://t.me/tiendddddd) · [GitHub](https://github.com/TiEnddd?tab=repositories)
 
-I support networks, workstations and live event infrastructure across multiple exhibition venues. My software development background helps me trace issues across the application, network and server layers.
+I maintain wired and wireless networks across several exhibition venues in Moscow. I troubleshoot connectivity, administer workstations remotely and diagnose storage failures in video recording systems.
 
-I'm currently focusing on Linux administration, infrastructure automation, containerization and service reliability.
+My background in Python and Django helps me follow a request from the network edge through the application to the database.
 
-## Technical skills
+## Selected work
 
-| Area | Technologies |
-| --- | --- |
-| Systems | Linux, Windows |
-| Networking | TCP/IP, DNS, DHCP, VLAN, OSPF |
-| Infrastructure | Docker, Docker Compose, Nginx |
-| Development | Python, C, C#, SQL |
-| Databases | PostgreSQL, MS SQL Server |
-| Tools | Git, GitHub Actions |
+### [YaMDb · deployment and infrastructure](https://github.com/TiEnddd/yamdb-deployment)
 
-## Selected projects
+A team-built reviews API. I worked on reviews, comments and title ratings, then revised the Docker build, Compose configuration and GitHub Actions workflow.
 
-- **[YaMDb Deployment](https://github.com/TiEnddd/yamdb-deployment)** — Run a prebuilt Django API image with PostgreSQL and Nginx using Docker Compose.
-- **[YaMDb Docker](https://github.com/TiEnddd/yamdb-docker)** — Build the API from source with persistent database storage and an Nginx reverse proxy. My work on the team project covered reviews, comments and ratings.
-- **[Yatube REST API](https://github.com/TiEnddd/yatube-rest-api)** — Social networking API built with Django REST Framework and JWT authentication.
+[Dockerfile](https://github.com/TiEnddd/yamdb-deployment/blob/master/api_yamdb/Dockerfile) · [Nginx routing](https://github.com/TiEnddd/yamdb-deployment/blob/master/infra/nginx/default.conf) · [Source build and team credits](https://github.com/TiEnddd/yamdb-docker)
 
-## Languages
+### [Yatube · REST API](https://github.com/TiEnddd/yatube-rest-api)
 
-Russian — Native · English — B1 · German — A2
+A publishing API built with Django REST Framework. The project covers JWT authentication, author-only edits, nested comments and subscriptions.
 
-[Telegram](https://t.me/tiendddddd)
+[Permission checks](https://github.com/TiEnddd/yatube-rest-api/blob/master/yatube_api/api/permissions.py) · [Tests](https://github.com/TiEnddd/yatube-rest-api/tree/master/tests)
+
+## Lab work
+
+- **Linux containers** — local YaMDb deployment with Nginx, Gunicorn and PostgreSQL. Checks cover API responses, static assets and restoring a database dump into an isolated copy.
+- **Network simulation** — VLAN segmentation, OSPF routing, DHCP, NAT and access control lists in Cisco Packet Tracer.
