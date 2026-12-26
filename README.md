@@ -6,8 +6,8 @@
 
 ## Проекты
 
-- **[YaMDb](https://github.com/TiEnddd/yamdb_final)** — развёртывание API в Docker Compose. В [конфигурации Nginx](https://github.com/TiEnddd/yamdb_final/tree/master/infra/nginx) можно посмотреть маршрутизацию запросов, а в [GitHub Actions](https://github.com/TiEnddd/yamdb_final/tree/master/.github/workflows) — проверки, сборку образа и этап деплоя.
-- **[Yatube](https://github.com/TiEnddd/api_final_yatube)** — REST API социальной сети. В [маршрутах](https://github.com/TiEnddd/api_final_yatube/blob/master/yatube_api/api/urls.py) собраны публикации, комментарии, подписки и JWT. Поведение API описано в [тестах](https://github.com/TiEnddd/api_final_yatube/tree/master/tests).
+- **[YaMDb](https://github.com/TiEnddd/yamdb-deployment)** — развёртывание API в Docker Compose. В [конфигурации Nginx](https://github.com/TiEnddd/yamdb-deployment/tree/master/infra/nginx) можно посмотреть маршрутизацию запросов, а в [GitHub Actions](https://github.com/TiEnddd/yamdb-deployment/tree/master/.github/workflows) — проверки, сборку образа и этап деплоя.
+- **[Yatube](https://github.com/TiEnddd/yatube-rest-api)** — REST API социальной сети. В [маршрутах](https://github.com/TiEnddd/yatube-rest-api/blob/master/yatube_api/api/urls.py) собраны публикации, комментарии, подписки и JWT. Поведение API описано в [тестах](https://github.com/TiEnddd/yatube-rest-api/tree/master/tests).
 
 ## Опыт и инструменты
 
