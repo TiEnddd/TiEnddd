@@ -1,16 +1,18 @@
-## Hi there 👋
+# Тихон Харитонов
 
-<!--
-**TiEnddd/TiEnddd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Системный администратор из Москвы. Поддерживаю сети и рабочие места в выставочных залах, настраиваю оборудование и трансляции для мероприятий. Учусь в МГТУ «СТАНКИН» на направлении «Информационные системы и технологии».
 
-Here are some ideas to get you started:
+Сейчас развиваюсь в сторону DevOps. Мне интересно, как провести приложение от коммита до работающего сервиса и как найти причину сбоя на каждом этапе.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+
+- **[YaMDb](https://github.com/TiEnddd/yamdb_final)** — развёртывание API в Docker Compose. В [конфигурации Nginx](https://github.com/TiEnddd/yamdb_final/tree/master/infra/nginx) можно посмотреть маршрутизацию запросов, а в [GitHub Actions](https://github.com/TiEnddd/yamdb_final/tree/master/.github/workflows) — проверки, сборку образа и этап деплоя.
+- **[Yatube](https://github.com/TiEnddd/api_final_yatube)** — REST API социальной сети. В [маршрутах](https://github.com/TiEnddd/api_final_yatube/blob/master/yatube_api/api/urls.py) собраны публикации, комментарии, подписки и JWT. Поведение API описано в [тестах](https://github.com/TiEnddd/api_final_yatube/tree/master/tests).
+
+## Опыт и инструменты
+
+- **Инфраструктура** — Windows, TCP/IP, VLAN, DHCP, DNS, Docker Compose, Nginx
+- **Разработка** — Python, Django REST Framework, C#, SQL Server, PostgreSQL, Git
+- **Трансляции** — OBS Studio, VDO.Ninja
+
+Русский — родной · English B1 · Deutsch A2
