@@ -1,18 +1,31 @@
-# Тихон Харитонов
+# Tikhon Kharitonov
 
-Системный администратор из Москвы. Поддерживаю сети и рабочие места в выставочных залах, настраиваю оборудование и трансляции для мероприятий. Учусь в МГТУ «СТАНКИН» на направлении «Информационные системы и технологии».
+**System Administrator · Infrastructure & DevOps**  
+Moscow, Russia
 
-Сейчас развиваюсь в сторону DevOps. Мне интересно, как провести приложение от коммита до работающего сервиса и как найти причину сбоя на каждом этапе.
+I support networks, workstations and live event infrastructure across multiple exhibition venues. My software development background helps me trace issues across the application, network and server layers.
 
-## Проекты
+I'm currently focusing on Linux administration, infrastructure automation, containerization and service reliability.
 
-- **[YaMDb](https://github.com/TiEnddd/yamdb-deployment)** — развёртывание API в Docker Compose. В [конфигурации Nginx](https://github.com/TiEnddd/yamdb-deployment/tree/master/infra/nginx) можно посмотреть маршрутизацию запросов, а в [GitHub Actions](https://github.com/TiEnddd/yamdb-deployment/tree/master/.github/workflows) — проверки, сборку образа и этап деплоя.
-- **[Yatube](https://github.com/TiEnddd/yatube-rest-api)** — REST API социальной сети. В [маршрутах](https://github.com/TiEnddd/yatube-rest-api/blob/master/yatube_api/api/urls.py) собраны публикации, комментарии, подписки и JWT. Поведение API описано в [тестах](https://github.com/TiEnddd/yatube-rest-api/tree/master/tests).
+## Technical skills
 
-## Опыт и инструменты
+| Area | Technologies |
+| --- | --- |
+| Systems | Linux, Windows |
+| Networking | TCP/IP, DNS, DHCP, VLAN, OSPF |
+| Infrastructure | Docker, Docker Compose, Nginx |
+| Development | Python, C, C#, SQL |
+| Databases | PostgreSQL, MS SQL Server |
+| Tools | Git, GitHub Actions |
 
-- **Инфраструктура** — Windows, TCP/IP, VLAN, DHCP, DNS, Docker Compose, Nginx
-- **Разработка** — Python, Django REST Framework, C#, SQL Server, PostgreSQL, Git
-- **Трансляции** — OBS Studio, VDO.Ninja
+## Selected projects
 
-Русский — родной · English B1 · Deutsch A2
+- **[YaMDb Deployment](https://github.com/TiEnddd/yamdb-deployment)** — Run a prebuilt Django API image with PostgreSQL and Nginx using Docker Compose.
+- **[YaMDb Docker](https://github.com/TiEnddd/yamdb-docker)** — Build the API from source with persistent database storage and an Nginx reverse proxy. My work on the team project covered reviews, comments and ratings.
+- **[Yatube REST API](https://github.com/TiEnddd/yatube-rest-api)** — Social networking API built with Django REST Framework and JWT authentication.
+
+## Languages
+
+Russian — Native · English — B1 · German — A2
+
+[Telegram](https://t.me/tiendddddd)
