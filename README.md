@@ -9,6 +9,8 @@ My background in Python and Django helps me follow a request from the network ed
 
 ## Selected work
 
+[Explore engineering changes by commit](https://github.com/TiEnddd/TiEnddd/blob/main/PROJECTS.md)
+
 ### [YaMDb · deployment and infrastructure](https://github.com/TiEnddd/yamdb-deployment)
 
 A team-built reviews API. I worked on reviews, comments and title ratings, then revised the Docker build, Compose configuration and GitHub Actions workflow.
